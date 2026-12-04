@@ -9,7 +9,6 @@ const GALLERY_URL = 'https://gallery.hovanhoa.net'
 const MUSIC_URL = 'https://music.hovanhoa.net'
 const STATUS_URL = 'https://status.hovanhoa.net'
 const INFO_URL = 'https://info.hovanhoa.net'
-const MOVIE_URL = 'https://movie.hovanhoa.net'
 const TWITTER = '_hovanhoa_'
 const LINKEDIN = 'hovanhoa'
 const GITHUB = 'hovanhoa'
@@ -89,6 +88,5 @@ export {
     MUSIC_URL,
     STATUS_URL,
     INFO_URL,
-    MOVIE_URL,
     ROLE,
 }
